@@ -4,7 +4,7 @@
 
 Software developer with **3+ years of experience** building and maintaining web applications, backend services, and CMS-driven platforms.
 
-My primary focus is **C# / .NET backend development**, with professional experience across **Optimizely, Kentico, and Umbraco**. I also work with the JavaScript/TypeScript ecosystem, including Next.js, React, Node.js, and PostgreSQL.
+My primary focus is **C# / .NET backend development**, with professional experience across **Optimizely, Kentico, and Umbraco**. I also work with the JavaScript/TypeScript ecosystem, including Next.js, React, Node.js, Prisma ORM and PostgreSQL.
 
 Currently pursuing a Computer Science degree at BINUS University.
 
@@ -90,7 +90,6 @@ Currently pursuing a Computer Science degree at BINUS University.
 
 - Backend development and REST APIs
 - Full-stack web applications
-- SaaS and business applications
 - Content management systems
 - Application performance and optimization
 - API integrations and third-party services
